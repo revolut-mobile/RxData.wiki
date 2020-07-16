@@ -43,12 +43,12 @@ private val observePortfolio: DataObservableDelegate<String, Portfolio> = DataOb
 
 When memory is empty: 
 
-![Memory is Empty](../images/DOD-rx_mem_empty.png)
+![Memory is Empty](https://raw.githubusercontent.com/wiki/revolut-mobile/RxData/images/DOD-rx_mem_empty.png)
 
 When memory has value empty: 
 
-![](../images/DOD-rx_mem_has_value.png)
+![](https://raw.githubusercontent.com/wiki/revolut-mobile/RxData/images/DOD-rx_mem_has_value.png)
 
 Whole algorithm diagram: 
 
-![](../images/DOD_algo.png)
+![](https://raw.githubusercontent.com/wiki/revolut-mobile/RxData/images/DOD_algo.png)
